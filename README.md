@@ -2,7 +2,9 @@
 
 ![Particles moved by curl noise](preview.jpg)
 
-A small TouchDesigner project that builds curl noise by hand with POPs, instead of using a ready-made one. It is the project file for a step-by-step video tutorial.
+A small TouchDesigner project that builds curl noise by hand with POPs, instead of using a ready-made one. It is the project file for a step-by-step video tutorial:
+
+**Video: https://youtu.be/9d7vjI9AuKE**
 
 Open `curl_noise_from_scratch.toe` in a build of TouchDesigner that has POPs. The file was saved with build 2025.33230 on macOS.
 
